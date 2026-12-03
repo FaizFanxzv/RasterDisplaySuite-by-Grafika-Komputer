@@ -1,0 +1,13 @@
+star_colors_mode0=2
+star_nonbg_mode0=665
+star_colors_mode1=129
+star_nonbg_mode1=1182
+star_colors_mode2=5
+star_nonbg_mode2=1189
+xor_twice_restores=true
+fill_diamond_4=2813
+fill_blocks_4=720
+fill_box_4=1156
+fill_diamond_8=10973
+fill_blocks_8=1440
+fill_box_8=1156

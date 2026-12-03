@@ -1,0 +1,6 @@
+out/
+out_headless/
+lib/
+target/
+sources.txt
+screenshots/frame_*.png

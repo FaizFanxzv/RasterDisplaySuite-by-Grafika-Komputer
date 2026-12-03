@@ -1,0 +1,12 @@
+garis (2,2)->(13,7) dx=11 dy=5 p0=-1
+k=0 pk=-1 pilih=E piksel=(3,2)
+k=1 pk=9 pilih=NE piksel=(4,3)
+k=2 pk=-3 pilih=E piksel=(5,3)
+k=3 pk=7 pilih=NE piksel=(6,4)
+k=4 pk=-5 pilih=E piksel=(7,4)
+k=5 pk=5 pilih=NE piksel=(8,5)
+k=6 pk=-7 pilih=E piksel=(9,5)
+k=7 pk=3 pilih=NE piksel=(10,6)
+k=8 pk=-9 pilih=E piksel=(11,6)
+k=9 pk=1 pilih=NE piksel=(12,7)
+k=10 pk=-11 pilih=E piksel=(13,7)

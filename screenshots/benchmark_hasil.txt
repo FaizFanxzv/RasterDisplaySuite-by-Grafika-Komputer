@@ -1,0 +1,17 @@
+# konfigurasi | ms/frame | FPS setara
+# lingkungan: OpenJDK Runtime Environment 21.0.13.0.3 | Linux | CPU inti: 1
+# 1500 frame pemanasan + median dari 7 putaran x 300 frame per konfigurasi
+Scene 1 - Bresenham (aliased) | 0.0036 | 279315
+Scene 1 - Xiaolin Wu | 0.0206 | 48462
+Scene 1 - SSAA 2x2 | 0.1601 | 6246
+Scene 2 - Region fill 4-conn | 0.0971 | 10296
+Scene 2 - Region fill 8-conn | 0.3210 | 3115
+Scene 3 - Scan-line polygon (3 bentuk) | 0.2118 | 4721
+Scene 4 - Sprite ALPHA_BLEND | 0.0248 | 40254
+Scene 4 - Sprite XOR | 0.0169 | 59325
+Scene 4 - Sprite REPLACE | 0.0168 | 59646
+Scene 4 + filter Invert | 0.0310 | 32242
+Scene 4 + filter Grayscale | 0.0455 | 21955
+Scene 4 + FlipH | 0.0368 | 27176
+Scene 5 - Seluruh algoritma | 0.0487 | 20514
+Scene 6 - Perbandingan AA | 0.1377 | 7261
